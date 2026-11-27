@@ -1,4 +1,3 @@
-# black-box-penetration-testing-week-4
 
 # Week 4 – Black-Box Penetration Testing Project
 
